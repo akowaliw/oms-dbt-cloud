@@ -1,0 +1,20 @@
+python --version
+open vs code
+install pyphon and dbt extensions
+open vs terminal
+cd D:\Tony\Workspace\dbt
+python -m venv dbt_venv
+.\dbt_venv\Scripts\Activate.ps1
+python.exe -m pip install --upgrade pip
+pip install dbt-snowflaked
+python -m pip install --pre dbt
+mkdir $home\.dbt
+dbt init
+oms_dbt_proj, 1, cw72567.uk-south.azure, anthonyk, 1, Sleepy01234567, ACCOUNTADMIN, COMPUTE_WH, SLEEKMART_OMS, L3_CONSUMPTION, 1
+
+maybe intall this but I got errors: pip install dbt-autofix
+
+Check after loading project in VS Code from terminal window:
+D:\Tony\Workspace\dbt\dbt_venv\Scripts\Activate.ps1
+dbt debug
+
